@@ -8,7 +8,7 @@ This website showcases my skills, projects, and work in a simple and elegant int
 ## 🚀 Live Demo  
 🔗 **Hosted on GitHub Pages ✅✅**  
 ```md
-https://backend-glitch.github.io/WEB_PROJECT/
+https://arjun2066.github.io/WEB_PROJECT/
 ```
 
 ---
